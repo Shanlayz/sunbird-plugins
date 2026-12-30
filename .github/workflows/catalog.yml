@@ -1,0 +1,26 @@
+name: Refresh Sunbird catalog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+permissions:
+  contents: write
+concurrency: catalog
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node build.mjs
+      - name: Publish changed catalog
+        run: |
+          gh release download --pattern external.json --output previous.json
+          if ! cmp -s previous.json external.json; then
+            gh release create "catalog-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" external.json \
+              --target "$GITHUB_SHA" --latest --title "Plugin catalog · $(date -u +%F)" \
+              --notes "Add Shanlayz/sunbird-plugins in Sunbird → Plugin Catalog → Add Repository."
+          fi
