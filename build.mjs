@@ -4,8 +4,8 @@ import { writeFileSync } from "node:fs";
 import assert from "node:assert/strict";
 
 const plugins = [
-  ["show-hidden-channels", "Browse cached No Access channels in a floating panel.", {
-    preview: true, warning: "Preview: Windows Phoenix testing is pending."
+  ["show-hidden-channels", "Show No Access placeholders in the native channel list.", {
+    preview: true, warning: "Single-account preview. Changes local channel records and blocks requests for locked rows. Windows testing pending."
   }],
   ["monofit", "Adjust sidebar, member list and profile widths for monospace fonts."],
   ["vc-narrator", "Announce voice activity with Windows text-to-speech.", {
