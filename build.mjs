@@ -13,7 +13,7 @@ const plugins = [
   }],
   ["no-member-accessories-lite", "Hide nameplates, clan tags, avatar decorations, name styles and profile effects locally.", {
     repo: "no-member-accessories-sunbird", path: "no-member-accessories-lite/dist/",
-    warning: "Requires Sunbird 0.9.0. Uses Discord API read and write permissions to filter incoming responses. Restart Phoenix after enabling."
+    warning: "Requires Sunbird 0.9.0. Uses Discord API read and write permissions to filter incoming responses. Restart after enabling; use Refresh cached members after updating."
   }],
   ["member-count", "Member Count (Stacked): separate online and total rows in server tooltips.", {
     repo: "sunbird", prefix: "member-count-stacked-", path: "plugins/member-count/dist/",
