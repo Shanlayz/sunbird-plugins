@@ -21,7 +21,7 @@ https://github.com/Shanlayz/sunbird-plugins/releases/latest/download/external.js
 | [Show Hidden Channels](https://github.com/Shanlayz/show-hidden-channels-sunbird) · preview | Windows x64 |
 | [MonoFit](https://github.com/Shanlayz/monofit-sunbird) | Windows x64 |
 | [VC Narrator](https://github.com/Shanlayz/vc-narrator-sunbird) · native speech helper | Windows x64 |
-| [No Member Accessories Lite](https://github.com/Shanlayz/no-member-accessories-sunbird) | Windows x64 |
+| [No Member Accessories Lite](https://github.com/Shanlayz/no-member-accessories-sunbird) · Sunbird 0.9.0 or later | Windows x64 |
 | [Member Count (Stacked)](https://github.com/Shanlayz/sunbird/tree/feature/member-count-stacked/plugins/member-count) | Desktop |
 
 ## Updates
