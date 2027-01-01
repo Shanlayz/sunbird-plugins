@@ -45,7 +45,7 @@
     "warning": "Shares the member-count ID with the bundled plugin. Choose one source.",
     "platform": "desktop",
     "format": "wasm",
-    "url": "https://raw.githubusercontent.com/Shanlayz/sunbird/member-count-stacked-v1.3.0/plugins/member-count/dist/member-count.wasm",
+    "url": "https://github.com/Shanlayz/sunbird/releases/download/member-count-stacked-v1.3.0/member-count.wasm",
     "sha256": "1a6125568bda6a10cfeffa17042cb6f68a0517e034f1e49e9ac513ff014c5667"
   }
 ]

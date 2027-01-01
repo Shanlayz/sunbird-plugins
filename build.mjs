@@ -16,15 +16,15 @@ const plugins = [
     warning: "Requires Sunbird 0.9.0. Uses Discord API read and write permissions to filter incoming responses. Restart after enabling; use Refresh cached members after updating."
   }],
   ["member-count", "Member Count (Stacked): separate online and total rows in server tooltips.", {
-    repo: "sunbird", prefix: "member-count-stacked-", path: "plugins/member-count/dist/",
+    repo: "sunbird", prefix: "member-count-stacked-", asset: "member-count.wasm",
     platform: "desktop", warning: "Shares the member-count ID with the bundled plugin. Choose one source."
   }]
 ];
 
 function entry([name, description, options = {}]) {
-  const { repo = `${name}-sunbird`, path = "", platform = "windows-x86_64",
+  const { repo = `${name}-sunbird`, path = "", asset, platform = "windows-x86_64",
     prefix = "", preview = false, warning } = options;
-  const format = path ? "wasm" : "js";
+  const format = path || asset ? "wasm" : "js";
   const file = `${name}.${format}`;
   const releases = JSON.parse(execFileSync("gh", ["api", `repos/Shanlayz/${repo}/releases?per_page=100`],
     { encoding: "utf8", maxBuffer: 8_000_000 }));
@@ -33,8 +33,10 @@ function entry([name, description, options = {}]) {
     .sort((a, b) => b.tag_name.localeCompare(a.tag_name, "en", { numeric: true }))[0];
   assert(latest, `No eligible release for ${name}`);
   const version = latest.tag_name.slice(prefix.length + 1);
-  const url = `https://raw.githubusercontent.com/Shanlayz/${repo}/${latest.tag_name}/${path}${file}`;
-  const bytes = execFileSync("curl", ["-fsS", "--retry", "3", url], { maxBuffer: 16_000_000 });
+  const url = asset
+    ? `https://github.com/Shanlayz/${repo}/releases/download/${latest.tag_name}/${asset}`
+    : `https://raw.githubusercontent.com/Shanlayz/${repo}/${latest.tag_name}/${path}${file}`;
+  const bytes = execFileSync("curl", ["-fsSL", "--retry", "3", url], { maxBuffer: 16_000_000 });
   const sha256 = createHash("sha256").update(bytes).digest("hex");
   assert.equal(latest.assets.find(a => a.name === file)?.digest, `sha256:${sha256}`, file);
   if (format === "js") assert.equal(bytes.toString().match(/^\/\/ @version (\S+)/m)?.[1], version);
