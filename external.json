@@ -42,7 +42,7 @@
     "name": "member-count",
     "version": "1.3.0",
     "description": "Member Count (Stacked): separate online and total rows in server tooltips.",
-    "warning": "Shares the member-count ID with the bundled plugin. Choose one source.",
+    "warning": "Shares the member-count ID with the bundled plugin. Choose one source. If Install does not click, type Stacked in catalog search first (hides the official card sharing the button ID).",
     "platform": "desktop",
     "format": "wasm",
     "url": "https://raw.githubusercontent.com/Shanlayz/sunbird/member-count-stacked-v1.3.0/plugins/member-count/dist/member-count.wasm",

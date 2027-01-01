@@ -17,7 +17,7 @@ const plugins = [
   }],
   ["member-count", "Member Count (Stacked): separate online and total rows in server tooltips.", {
     repo: "sunbird", prefix: "member-count-stacked-", path: "plugins/member-count/dist/",
-    platform: "desktop", warning: "Shares the member-count ID with the bundled plugin. Choose one source."
+    platform: "desktop", warning: "Shares the member-count ID with the bundled plugin. Choose one source. If Install does not click, type Stacked in catalog search first (hides the official card sharing the button ID)."
   }]
 ];
 

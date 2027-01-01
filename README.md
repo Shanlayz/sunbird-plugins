@@ -14,6 +14,12 @@ https://github.com/Shanlayz/sunbird-plugins/releases/latest/download/external.js
 
 **Moving from + URL or + File?** Adding the repository alone does not change an installed plugin's source. Record your settings, remove the standalone copy and install the same plugin from this catalog once. For Member Count, choose either the bundled version or Stacked.
 
+**Member Count (Stacked) Install button won't click?** Sunbird's catalog also lists an official `member-count` card, and both cards' buttons get the same internal button ID (`sunbird-cat-member-count`), which breaks click handling. Type **`Stacked`** in the Plugin Catalog search box so only the Stacked card remains (redraw tabs if the button stays gray), then click **Install**. Or install directly with **Plugins → Install from URL** (`LinkPlus` toolbar icon) using:
+
+```text
+https://raw.githubusercontent.com/Shanlayz/sunbird/member-count-stacked-v1.3.0/plugins/member-count/dist/member-count.wasm
+```
+
 ## Plugins
 
 | Plugin | Target |
