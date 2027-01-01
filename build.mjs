@@ -16,7 +16,7 @@ const plugins = [
     warning: "Requires Sunbird 0.9.0. Uses Discord API read and write permissions to filter incoming responses. Restart after enabling; use Refresh cached members after updating."
   }],
   ["member-count", "Member Count (Stacked): separate online and total rows in server tooltips.", {
-    repo: "sunbird", prefix: "member-count-stacked-", asset: "member-count.wasm",
+    repo: "sunbird", prefix: "member-count-stacked-", path: "plugins/member-count/dist/",
     platform: "desktop", warning: "Shares the member-count ID with the bundled plugin. Choose one source."
   }]
 ];
