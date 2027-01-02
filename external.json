@@ -30,13 +30,13 @@
   },
   {
     "name": "no-member-accessories-lite",
-    "version": "0.3.1",
+    "version": "0.3.4",
     "description": "Hide nameplates, clan tags, avatar decorations, name styles and profile effects locally.",
-    "warning": "Requires Sunbird 0.9.0. Uses Discord API read and write permissions to filter incoming responses. Restart after enabling; use Refresh cached members after updating.",
+    "warning": "Requires Sunbird 0.9.0. Uses Discord API read and write permissions to filter incoming responses. Restart after enabling (Restart Now in Sunbird's prompt); cache refresh runs automatically after startup.",
     "platform": "windows-x86_64",
     "format": "wasm",
-    "url": "https://raw.githubusercontent.com/Shanlayz/no-member-accessories-sunbird/v0.3.1/no-member-accessories-lite/dist/no-member-accessories-lite.wasm",
-    "sha256": "d1e837d7e0f7d5dd4079bf30aaf52d353e90042dcdee18fea3f1a68d5d0f7e54"
+    "url": "https://raw.githubusercontent.com/Shanlayz/no-member-accessories-sunbird/v0.3.4/no-member-accessories-lite/dist/no-member-accessories-lite.wasm",
+    "sha256": "cba36d37396665032c5a48024b33167c8e9427270208dd3c7016acc6a937dc4c"
   },
   {
     "name": "member-count",
